@@ -1,0 +1,22 @@
+# Automatic Cutting Machine 
+## Project Objectives, Functions and Constraints 
+|Sl.no|Question|Answer|Objective|Function|Constraint|
+|-----|--------|------|---------|--------|----------|
+|1|What kind of Machinne do you need ?|Automatic Cutting Machine for Farming|Yes|||
+|2|What is the Budget?|3500|||Yes|
+|3|What is the size and dimension of machine ?|1m * 1m * 1m|||Yes|
+|4|How should be the cutting Done?|The cutting should be clean and uniform||Yes||
+|5|What are the safety measures taken?|The blade should be placed safely in the machine.|Yes|||
+|6|Should there be any storage compartment? |There should be a contariner to store the cutted materials||Yes||
+|7|What kind of energy should the machine use ?|Electricity ||Yes||
+|8|How should be the usablity of the Machine?|Should be easy to use for the farmers||Yes||
+|9|Mobility?|Should be portable to transport||Yes||
+|10|What should be the weight?|Should be light weight so that it is easy to caary.||Yes||
+|11|What should be the speed of cutting?|Should be able to regulate the speed of cutting||Yes||
+|12|Indication|Machine ON/OFF Status||Yes||
+|13|Repairability? |The parts should be eay to repair and replace.||Yes||
+|14|Indication|Battery Level indication||Yes||
+|15|Indication|Error Indication||Yes||
+|16|Indication|Cutting Progress indicatoin||Yes||
+|17|Dispencing|Should be able to dispense waste properly||Yes||
+|18|Transport|Shoud be a proper transportation to carry the grass||Yes||
