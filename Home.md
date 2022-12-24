@@ -21,7 +21,8 @@
 |17|Dispencing|Should be able to dispense waste properly||Yes||
 |18|Transport|Shoud be a proper transportation to carry the grass||Yes||
 
-##Function Tree
+## Function Tree
+<img src="https://github.com/aarya7759/AutomaticCuttingMachine/blob/main/Automatic%20Cutting%20Machine%20function%20flowchart.png">
 
 ## Morpological Chart
 |Sl.no|Subfunctions|Means 1|Means 2|Means 3|Means 4|
