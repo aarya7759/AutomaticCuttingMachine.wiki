@@ -20,3 +20,13 @@
 |16|Indication|Cutting Progress indicatoin||Yes||
 |17|Dispencing|Should be able to dispense waste properly||Yes||
 |18|Transport|Shoud be a proper transportation to carry the grass||Yes||
+
+## Morpological Chart
+|Sl.no|Subfunctions|Means 1|Means 2|Means 3|Means 4|
+|-----|------------|-------|-------|-------|-------|
+|1|Clean and Uniform Cutting|Blades|Knife|Plastic wire Cutting|Saw|
+|2|Compartment|Metal Box|Polythene trash bag|Plastic Box||
+|3|Speed Regulation|Electric Regulator|IC|Using Gears|Using Belt Drives|
+|4|Transport|Conveyor Belt|Rotating Motor|Air|Wheel System|
+|5|Indication|LED Indication|Digital Display|Buzzer|Speaker|
+|6|Energy|Battery|Solar|||
