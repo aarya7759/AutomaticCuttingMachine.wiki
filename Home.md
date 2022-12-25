@@ -40,3 +40,6 @@
 |Clean and Uniform Cutting|Blades|Kinfe||plastic Wire cutter|Saw|
 |Compartment|Metal Box|Polythene Trash Bag|Plastic Box|Plastic Box|
 |Speed Regulation|Using IC|Using gears|Using electeic regulator|Using IC|
+|Transport|Conveyor Belt|Rotating Mover|Air Blower|Wheel System|
+|Indication|Digital Display|LED Indication|Buzzer|Speaker|
+|Energy|Battery|Battery|Solar|Solar|
