@@ -33,3 +33,10 @@
 |4|Transport|Conveyor Belt|Rotating Motor|Air|Wheel System|
 |5|Indication|LED Indication|Digital Display|Buzzer|Speaker|
 |6|Energy|Battery|Solar|||
+
+## Selection of means for each concept
+|Sub-Functions|Concept 1|Concept 2|Concept 3|Concept 4|
+|-------------|---------|---------|---------|---------|
+|Clean and Uniform Cutting|Blades|Kinfe||plastic Wire cutter|Saw|
+|Compartment|Metal Box|Polythene Trash Bag|Plastic Box|Plastic Box|
+|Speed Regulation|Using IC|Using gears|Using electeic regulator|Using IC|
